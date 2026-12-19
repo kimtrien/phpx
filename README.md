@@ -8,7 +8,7 @@ Production-ready PHP base image powered by FrankenPHP with all common extensions
 
 ## Features
 
-- **FrankenPHP 1.12** - Modern PHP application server
+- **FrankenPHP 1.14** - Modern PHP application server
 - **PHP 8.5 & 8.4** - Latest PHP versions
 - **Alpine Linux** - Minimal footprint
 - **Multi-Architecture** - Supports AMD64 and ARM64 (Apple Silicon, AWS Graviton)
@@ -113,8 +113,8 @@ RUN composer install --no-dev --optimize-autoloader
 - `kimtrien/phpx:php8.4` - PHP 8.4
 
 **Version-specific (with FrankenPHP):**
-- `kimtrien/phpx:php8.5-frankenphp1.12`
-- `kimtrien/phpx:php8.4-frankenphp1.12`
+- `kimtrien/phpx:php8.5-frankenphp1.14`
+- `kimtrien/phpx:php8.4-frankenphp1.14`
 
 **Release tags (when you push GitHub tags like `v1.0.0`):**
 - `kimtrien/phpx:v1.0.0` - PHP 8.5 (default)
@@ -133,8 +133,8 @@ RUN composer install --no-dev --optimize-autoloader
 - `ghcr.io/kimtrien/phpx:php8.4` - PHP 8.4
 
 **Version-specific (with FrankenPHP):**
-- `ghcr.io/kimtrien/phpx:php8.5-frankenphp1.12`
-- `ghcr.io/kimtrien/phpx:php8.4-frankenphp1.12`
+- `ghcr.io/kimtrien/phpx:php8.5-frankenphp1.14`
+- `ghcr.io/kimtrien/phpx:php8.4-frankenphp1.14`
 
 **Release tags (when you push GitHub tags like `v1.0.0`):**
 - `ghcr.io/kimtrien/phpx:v1.0.0` - PHP 8.5 (default)
@@ -156,7 +156,7 @@ Docker automatically pulls the correct architecture for your platform.
 ## Building Locally
 
 ```bash
-# Default: PHP 8.5, FrankenPHP 1.12
+# Default: PHP 8.5, FrankenPHP 1.14
 ./build.sh
 
 # PHP 8.4
@@ -189,9 +189,9 @@ Using this base image vs building from scratch:
 
 | PHP Version | FrankenPHP Version | Status |
 |-------------|-------------------|--------|
-| 8.5 | 1.12 | ✅ Active |
-| 8.4 | 1.12 | ✅ Active |
-| 8.3 | 1.12 | 🔄 On request |
+| 8.5 | 1.14 | ✅ Active |
+| 8.4 | 1.14 | ✅ Active |
+| 8.3 | 1.14 | 🔄 On request |
 
 ## GitHub Actions Setup
 
