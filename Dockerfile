@@ -34,6 +34,7 @@ RUN apk upgrade --no-cache \
     mysql-dev \
     postgresql-dev \
     libssh2-dev \
+    gmp-dev \
     imagemagick-dev \
     git \
     && docker-php-ext-configure gd --with-avif --with-freetype --with-jpeg --with-webp \
@@ -45,6 +46,8 @@ RUN apk upgrade --no-cache \
     zip \
     bcmath \
     exif \
+    pcntl \
+    gmp \
     ftp \
     && install-php-extensions redis imagick ssh2 \
     && runDeps="$( \
