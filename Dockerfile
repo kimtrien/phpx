@@ -10,7 +10,11 @@ ARG FRANKENPHP_VERSION
 # Build-only packages live in the .build-deps virtual group below and are removed
 # in this same RUN once the extensions are compiled, so the deleted files never
 # land in the final layer diff.
-RUN apk add --no-cache \
+# `apk upgrade` first: the base image can lag behind the Alpine repo, and -dev
+# packages pin exact versions of their runtime libs (e.g. musl-dev requires
+# musl=<same version>), so installing them without upgrading fails.
+RUN apk upgrade --no-cache \
+    && apk add --no-cache \
     postgresql-client \
     imagemagick \
     zip \
