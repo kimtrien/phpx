@@ -40,6 +40,7 @@ RUN apk add --no-cache \
     intl \
     zip \
     bcmath \
+    exif \
     ftp \
     && install-php-extensions redis imagick ssh2 \
     && runDeps="$( \

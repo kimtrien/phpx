@@ -20,6 +20,7 @@ Production-ready PHP base image powered by FrankenPHP with all common extensions
   - `intl` - Internationalization
   - `zip` - Archive handling
   - `bcmath` - Arbitrary precision math
+  - `exif` - Image metadata (EXIF) reading
   - `ftp` - FTP support
   - `opcache` - Performance optimization
   - `redis` - Redis client
